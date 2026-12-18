@@ -1,0 +1,77 @@
+{
+  "referenceDate": "2026-12-18",
+  "items": [
+    {
+      "label": "Review the case file",
+      "amount": 90,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "study"
+    },
+    {
+      "label": "Organize exhibits",
+      "amount": 60,
+      "weight": 5,
+      "done": true,
+      "flag": true,
+      "days": 0,
+      "group": "documents"
+    },
+    {
+      "label": "Witness confirmations",
+      "amount": 30,
+      "weight": 4,
+      "done": false,
+      "flag": false,
+      "days": 2,
+      "group": "people"
+    },
+    {
+      "label": "Print copies (3 sets)",
+      "amount": 25,
+      "weight": 3,
+      "done": false,
+      "flag": true,
+      "days": 1,
+      "group": "documents"
+    },
+    {
+      "label": "Travel and arrival plan",
+      "amount": 20,
+      "weight": 2,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "logistics"
+    },
+    {
+      "label": "Opening statement outline",
+      "amount": 45,
+      "weight": 5,
+      "done": false,
+      "flag": false,
+      "days": -1,
+      "group": "study"
+    },
+    {
+      "label": "ID and court notice",
+      "amount": 5,
+      "weight": 4,
+      "done": true,
+      "flag": true,
+      "days": 0,
+      "group": "documents"
+    },
+    {
+      "label": "Questions for the other party",
+      "amount": 40,
+      "weight": 3,
+      "done": false,
+      "flag": false,
+      "days": 3,
+      "group": "study"
+    }
+  ]
+}
